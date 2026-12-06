@@ -28,7 +28,7 @@ To update the consensus board, edit `data/board_2027.csv` and run the workflow m
 ## Develop
 ```bash
 npm install
-npm run dev            # http://localhost:5173/nfl-draft-war-room/
+npm run dev            # http://localhost:5173/
 npm run build          # → dist/
 
 # rebuild data locally
